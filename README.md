@@ -1,4 +1,3 @@
-# nomula-akhila127.github.io
 # NOMULA AKHILA | DATA ANALYST
 
 Aspiring Data Analyst | SQL • Python • Excel • Power BI 📊
